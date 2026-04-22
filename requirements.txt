@@ -1,7 +1,7 @@
 # Core dependencies (always install)
 torch>=2.0.0
 torchvision>=0.15.0
-pytorch-lightning>=2.0.0
+pytorch-lightning>=2.6.1
 lightning[extra]
 
 # Hydra for configs
