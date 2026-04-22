@@ -1,6 +1,6 @@
 # Core dependencies (always install)
 torch>=2.0.0
-torchvision>=0.15.0
+torchvision>=0.26.0
 pytorch-lightning>=2.0.0
 lightning[extra]
 
